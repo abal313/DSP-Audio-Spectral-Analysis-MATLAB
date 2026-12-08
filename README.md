@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35683723/README.md)
 # Digital Signal Processing (DSP) & Spectral Analysis Suite in MATLAB
 
 **Author:** Abolfazl Alizadeh (*Department of Electrical Engineering, Ferdowsi University of Mashhad — Course Grade: 20/20*)
@@ -78,3 +77,7 @@
 ![H2 Pole-Zero Diagram](07_Geometric_PoleZero_FreqResponse/figures/04_H2_pole_zero_diagram.png)
 ![H3 All-Pass Pole-Zero Diagram](07_Geometric_PoleZero_FreqResponse/figures/05_H3_allpass_pole_zero_diagram.png)
 ![H3 Geometric vs freqz Comparison](07_Geometric_PoleZero_FreqResponse/figures/14_H3_geometric_vs_freqz_overlay.png)
+
+---
+
+> **Attribution Note:** `07_Geometric_PoleZero_FreqResponse/dpzplot.m` is a standard textbook pole-zero plotting utility (*Computer Explorations in Signals and Systems using MATLAB*, Buck, Daniel & Singer, Prentice Hall, 1997) retained for verification alongside original scripts.
