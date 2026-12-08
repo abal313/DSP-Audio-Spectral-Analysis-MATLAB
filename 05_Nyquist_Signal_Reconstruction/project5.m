@@ -37,7 +37,7 @@ grid on;
 ti = -2:Ti:2;      % interpolation time
 
 % Bandlimited interpolation filter (windowed sinc)
-hbl = sinc(ti/T) / T;
+hbl = sinc(ti/T);
 hbl(abs(ti) > 2) = 0;
 
 % Linear interpolation filter
