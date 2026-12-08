@@ -1,10 +1,10 @@
-%%Echo cancellation projest%%
+%% Echo Cancellation Project %%
 clc;
 clear;
 %% parameters:
 Fs = 44100; %frequency of sampling in recording.
 T = 3; %time of recording voice.
-N  = 20000; %Echo samples shift(about of 0.11 seconds).
+N  = 20000; % Echo delay in samples (~0.454 seconds at Fs = 44.1 kHz)
 alpha = 0.7 ; % echo coefficient
 %% main code:
 %%1.recording and playing recorded voice.
