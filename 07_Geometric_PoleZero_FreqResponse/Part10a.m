@@ -1,7 +1,7 @@
 clc
 clear
 close all
-%% Abolfazl Alizadeh 4012202374 - DSP HW#7 - Part a
+%% Abolfazl Alizadeh - DSP Project #7 - Part a
 
 b1 = [1];
 a1 = [1 -0.9 0.81];
