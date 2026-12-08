@@ -1,3 +1,11 @@
+if ~exist('x1', 'var') || ~exist('x2', 'var')
+    n_idx = 0:124;
+    x1 = (sinc(0.4 * (n_idx - 62))).^2;
+    x2 = (sinc(0.2 * (n_idx - 62))).^2;
+end
+if ~exist('N', 'var')
+    N = 2048;
+end
 % Downsample signals by M=2
 M = 2;
 xd1 = x1(1:M:length(x1));  % Downsampling using the length of x1

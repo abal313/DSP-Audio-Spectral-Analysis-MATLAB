@@ -1,3 +1,8 @@
+if ~exist('x1', 'var') || ~exist('x2', 'var')
+    n_idx = 0:124;
+    x1 = (sinc(0.4 * (n_idx - 62))).^2;
+    x2 = (sinc(0.2 * (n_idx - 62))).^2;
+end
 clc
 N = 2048;
 k = 0 : N-1;
