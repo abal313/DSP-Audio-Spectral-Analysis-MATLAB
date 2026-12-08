@@ -39,7 +39,8 @@ fprintf('Filter Duration: %.4f seconds\n\n', M/Fs);
 %%  PART 3: DIRECT TIME-DOMAIN CONVOLUTION (for comparison) 
 fprintf('-------- DIRECT CONVOLUTION --------\n');
 tic;
-y_direct = conv(x, h, 'same');  % Direct convolution
+y_direct_full = conv(x, h);  % Direct causal linear convolution
+y_direct = y_direct_full(1:N_signal);  % Truncate to match OLA causal alignment
 time_direct = toc;
 fprintf('Direct convolution completed in %.6f seconds\n\n', time_direct);
 
@@ -73,7 +74,7 @@ for k = 0:num_blocks-1
     % Compute DFT of the block
     X_block = fft(x_block_padded);
     % Multiply in frequency domain (equivalent to convolution in time domain)
-    Y_block = X_block .* H';
+    Y_block = X_block .* H.';  % Non-conjugate transpose (preserve linear phase)
     % Compute IDFT to get back to time domain
     y_block = ifft(Y_block);
     y_block = real(y_block);  % Take real part (remove numerical noise)
